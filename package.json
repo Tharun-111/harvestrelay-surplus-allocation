@@ -1,0 +1,17 @@
+{
+  "name": "harvest-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A fictional food surplus allocation and timed handoff simulation",
+  "scripts": {
+    "test": "node --test",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "dev": "vite",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "engines": {"node": ">=22 <25"},
+  "dependencies": {"express": "5.3.0", "mongodb": "8.0.0", "react": "19.3.1", "react-dom": "19.3.1", "vite": "8.4.6"},
+  "devDependencies": {"playwright":"1.66.1"}
+}
